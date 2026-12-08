@@ -1,4 +1,6 @@
-//un programa que convierta una lectura de un ADC de 12 bits (0 a 4095, referencia 3,3 V) al voltaje real de una celda medida a través de un divisor resistivo de 100 kΩ y 47 kΩ
+//un programa que convierta una lectura de un ADC de 12 bits
+//  (0 a 4095, referencia 3,3 V) al voltaje real de una celda
+//  medida a través de un divisor resistivo de 100 kΩ y 47 kΩ
 #include <stdio.h>
 int main(void){
     int lectura_adc;
